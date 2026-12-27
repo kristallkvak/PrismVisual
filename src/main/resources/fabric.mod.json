@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "prismvisuals",
+  "version": "2.1.0",
+  "name": "PrismVisuals PRO",
+  "description": "Оптимизированные PvP и PvE визуалы для Minecraft 1.21.4",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.prismvisuals.PrismVisuals"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": ">=0.116.0"
+  }
+}
